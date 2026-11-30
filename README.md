@@ -13,7 +13,7 @@ Uma folha é definida como um vértice cujo grau na árvore geradora é igual a 
 O objetivo é maximizar a quantidade de vértices com grau 1 na árvore geradora:
 
 \[
-\max \left|\{v \in V : grau_T(v)=1\}\right|
+max |{ v ∈ V : grauT(v) = 1 }|.
 \]
 
 Uma árvore geradora deve conectar todos os vértices do grafo original, sem formar ciclos e utilizando apenas arestas pertencentes ao grafo.
